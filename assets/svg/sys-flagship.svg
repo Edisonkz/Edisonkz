@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" role="img" aria-label="GlucoVision AI — Copiloto Cardiometabólico End-to-End">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" role="img" aria-label="GlucoVision AI — Copiloto Clínico E2E">
   <defs>
     
   <pattern id="bpGrid" width="40" height="40" patternUnits="userSpaceOnUse">
@@ -25,11 +25,11 @@
   <text x="224" y="41" text-anchor="middle" class="m" fill="#fbbf24" font-size="10.2" font-weight="700" letter-spacing="0.9">★ TOP PROYECTO · HACKATHON SAMSUNG INNOVATION CAMPUS 2026</text>
   <text x="1168" y="41" text-anchor="end" class="m" fill="#fbbf24" font-size="11.5" font-weight="700">VER CASO DE ESTUDIO ↗</text>
 
-  <!-- Title & Copy -->
-  <text x="30" y="92" class="s" fill="#f8fafc" font-size="26" font-weight="800">GlucoVision AI — Copiloto Cardiometabólico End-to-End</text>
-  <text x="30" y="122" class="s" fill="#cbd5e1" font-size="13.5">Mi proyecto más importante y uno de los mejores de la Hackathon SIC 2026 (ISIL). Ecosistema clínico preventivo desplegado</text>
-  <text x="30" y="142" class="s" fill="#cbd5e1" font-size="13.5">en Google Cloud Run + Cloud SQL PG16 con IA explicable, RapidOCR (ONNX), Copiloto Lumi (Gemini + ElevenLabs) y Galaxy Watch.</text>
-  <text x="30" y="172" class="m" fill="#34d399" font-size="11.5" font-weight="700">▸ 101+ pruebas CI/CD (75 Flutter + 26 Spring Boot + pytest) · 97.1% seguridad diabetes · Flyway V1–V3</text>
+  <!-- Title & Copy (Strictly bounded left column x=30..625) -->
+  <text x="30" y="92" class="s" fill="#f8fafc" font-size="24" font-weight="800">GlucoVision AI — Copiloto Clínico E2E</text>
+  <text x="30" y="122" class="s" fill="#cbd5e1" font-size="13.5">Proyecto insignia y uno de los mejores de la Hackathon SIC 2026 (ISIL).</text>
+  <text x="30" y="143" class="s" fill="#cbd5e1" font-size="13.5">Desplegado en Cloud Run + PG16 con TreeSHAP, RapidOCR, Lumi y Galaxy Watch.</text>
+  <text x="30" y="173" class="m" fill="#34d399" font-size="11.5" font-weight="700">▸ 101+ tests CI/CD · 97.1% seguridad diabetes · Flyway V1–V3</text>
 
   <!-- Right Live Architecture Pipeline Diagram -->
   <text x="676" y="80" class="m" fill="#22d3ee" font-size="10" font-weight="700" letter-spacing="1.4">ARQUITECTURA EN VIVO · GOOGLE CLOUD RUN</text>

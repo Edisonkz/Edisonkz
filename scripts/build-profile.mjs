@@ -536,11 +536,11 @@ function renderPills(tags, startX, y, borderHex = C.primaryBright) {
   <text x="224" y="41" text-anchor="middle" class="m" fill="${C.gold}" font-size="10.2" font-weight="700" letter-spacing="0.9">${esc(f.badge)}</text>
   <text x="1168" y="41" text-anchor="end" class="m" fill="${C.gold}" font-size="11.5" font-weight="700">VER CASO DE ESTUDIO ↗</text>
 
-  <!-- Title & Copy -->
-  <text x="30" y="92" class="s" fill="${C.textPrimary}" font-size="26" font-weight="800">${esc(f.title)}</text>
+  <!-- Title & Copy (Strictly bounded left column x=30..625) -->
+  <text x="30" y="92" class="s" fill="${C.textPrimary}" font-size="24" font-weight="800">${esc(f.title)}</text>
   <text x="30" y="122" class="s" fill="${C.textSecondary}" font-size="13.5">${esc(f.desc1)}</text>
-  <text x="30" y="142" class="s" fill="${C.textSecondary}" font-size="13.5">${esc(f.desc2)}</text>
-  <text x="30" y="172" class="m" fill="${C.emerald}" font-size="11.5" font-weight="700">▸ ${esc(f.metric)}</text>
+  <text x="30" y="143" class="s" fill="${C.textSecondary}" font-size="13.5">${esc(f.desc2)}</text>
+  <text x="30" y="173" class="m" fill="${C.emerald}" font-size="11.5" font-weight="700">▸ ${esc(f.metric)}</text>
 
   <!-- Right Live Architecture Pipeline Diagram -->
   <text x="676" y="80" class="m" fill="${C.aqua}" font-size="10" font-weight="700" letter-spacing="1.4">ARQUITECTURA EN VIVO · GOOGLE CLOUD RUN</text>
@@ -672,49 +672,50 @@ writeSvg('footer.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120
 // ============================================================================
 // 8. AUTO-GENERATE README.md (Zero stray blue underscores, balanced 1 + 2×3)
 // ============================================================================
+const V = '3';
 const sysRows = [];
 for (let i = 0; i < profile.systems.length; i += 2) {
   const a = profile.systems[i];
   const b = profile.systems[i + 1];
   const line = b
-    ? `<a href="${a.url}"><img src="assets/svg/${a.file}" width="49%" alt="${esc(a.code + ' ' + a.title)}" /></a>&nbsp;<a href="${b.url}"><img src="assets/svg/${b.file}" width="49%" alt="${esc(b.code + ' ' + b.title)}" /></a>`
-    : `<a href="${a.url}"><img src="assets/svg/${a.file}" width="100%" alt="${esc(a.code + ' ' + a.title)}" /></a>`;
+    ? `<a href="${a.url}"><img src="assets/svg/${a.file}?v=${V}" width="49%" alt="${esc(a.code + ' ' + a.title)}" /></a>&nbsp;<a href="${b.url}"><img src="assets/svg/${b.file}?v=${V}" width="49%" alt="${esc(b.code + ' ' + b.title)}" /></a>`
+    : `<a href="${a.url}"><img src="assets/svg/${a.file}?v=${V}" width="100%" alt="${esc(a.code + ' ' + a.title)}" /></a>`;
   sysRows.push(line);
 }
 
 const readme = `<div align="center">
 
-<a href="${profile.portfolioUrl}/"><img src="assets/svg/hero.svg" width="100%" alt="${esc(profile.fullName)} — Software &amp; Solutions Architect E2E" /></a>
+<a href="${profile.portfolioUrl}/"><img src="assets/svg/hero.svg?v=${V}" width="100%" alt="${esc(profile.fullName)} — Software &amp; Solutions Architect E2E" /></a>
 
 <br />
 
-<a href="${profile.portfolioUrl}/"><img src="assets/svg/cta-portafolio.svg" height="44" alt="Ver Portafolio" /></a>&nbsp;<a href="${profile.portfolioUrl}/proyectos"><img src="assets/svg/cta-sistemas.svg" height="44" alt="Sistemas" /></a>&nbsp;<a href="${profile.linkedinUrl}"><img src="assets/svg/cta-linkedin.svg" height="44" alt="LinkedIn" /></a>&nbsp;<a href="mailto:${profile.email}"><img src="assets/svg/cta-email.svg" height="44" alt="Email" /></a>&nbsp;<a href="${profile.portfolioUrl}/contacto"><img src="assets/svg/cta-contacto.svg" height="44" alt="Contacto" /></a>
+<a href="${profile.portfolioUrl}/"><img src="assets/svg/cta-portafolio.svg?v=${V}" height="44" alt="Ver Portafolio" /></a>&nbsp;<a href="${profile.portfolioUrl}/proyectos"><img src="assets/svg/cta-sistemas.svg?v=${V}" height="44" alt="Sistemas" /></a>&nbsp;<a href="${profile.linkedinUrl}"><img src="assets/svg/cta-linkedin.svg?v=${V}" height="44" alt="LinkedIn" /></a>&nbsp;<a href="mailto:${profile.email}"><img src="assets/svg/cta-email.svg?v=${V}" height="44" alt="Email" /></a>&nbsp;<a href="${profile.portfolioUrl}/contacto"><img src="assets/svg/cta-contacto.svg?v=${V}" height="44" alt="Contacto" /></a>
 
 <br /><br />
 
-<img src="assets/svg/pillars.svg" width="100%" alt="Cómo construyo soluciones End-to-End" />
+<img src="assets/svg/pillars.svg?v=${V}" width="100%" alt="Cómo construyo soluciones End-to-End" />
 
 <br /><br />
 
-<img src="assets/svg/stack-layers.svg" width="100%" alt="Stack de Producción — 24 módulos en 3 capas" />
+<img src="assets/svg/stack-layers.svg?v=${V}" width="100%" alt="Stack de Producción — 24 módulos en 3 capas" />
 
 <br /><br />
 
-<a href="${profile.portfolioUrl}/proyectos"><img src="assets/svg/systems-header.svg" width="100%" alt="07 Sistemas End-to-End" /></a>
+<a href="${profile.portfolioUrl}/proyectos"><img src="assets/svg/systems-header.svg?v=${V}" width="100%" alt="07 Sistemas End-to-End" /></a>
 
 <br />
 
-<a href="${profile.flagship.url}"><img src="assets/svg/sys-flagship.svg" width="100%" alt="${esc(profile.flagship.title)}" /></a>
+<a href="${profile.flagship.url}"><img src="assets/svg/sys-flagship.svg?v=${V}" width="100%" alt="${esc(profile.flagship.title)}" /></a>
 
 ${sysRows.join('\n\n')}
 
 <br /><br />
 
-<img src="assets/svg/github-telemetry.svg" width="100%" alt="Telemetría de Ingeniería GitHub" />
+<img src="assets/svg/github-telemetry.svg?v=${V}" width="100%" alt="Telemetría de Ingeniería GitHub" />
 
 <br /><br />
 
-<a href="${profile.portfolioUrl}/"><img src="assets/svg/footer.svg" width="100%" alt="${esc(profile.fullName)} — edisonkz.netlify.app" /></a>
+<a href="${profile.portfolioUrl}/"><img src="assets/svg/footer.svg?v=${V}" width="100%" alt="${esc(profile.fullName)} — edisonkz.netlify.app" /></a>
 
 </div>
 `;

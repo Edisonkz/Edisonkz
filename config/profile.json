@@ -22,12 +22,12 @@
   "flagship": {
     "code": "01",
     "badge": "★ TOP PROYECTO · HACKATHON SAMSUNG INNOVATION CAMPUS 2026",
-    "title": "GlucoVision AI — Copiloto Cardiometabólico End-to-End",
+    "title": "GlucoVision AI — Copiloto Clínico E2E",
     "url": "https://edisonkz.netlify.app/sistemas/glucovision",
     "repoLabel": "github.com/Edisonkz/GlucoVision-AI · Google Cloud Run",
-    "desc1": "Mi proyecto más importante y uno de los mejores de la Hackathon SIC 2026 (ISIL). Ecosistema clínico preventivo desplegado",
-    "desc2": "en Google Cloud Run + Cloud SQL PG16 con IA explicable, RapidOCR (ONNX), Copiloto Lumi (Gemini + ElevenLabs) y Galaxy Watch.",
-    "metric": "101+ pruebas CI/CD (75 Flutter + 26 Spring Boot + pytest) · 97.1% seguridad diabetes · Flyway V1–V3",
+    "desc1": "Proyecto insignia y uno de los mejores de la Hackathon SIC 2026 (ISIL).",
+    "desc2": "Desplegado en Cloud Run + PG16 con TreeSHAP, RapidOCR, Lumi y Galaxy Watch.",
+    "metric": "101+ tests CI/CD · 97.1% seguridad diabetes · Flyway V1–V3",
     "pipeline": [
       { "node": "Flutter 3", "sub": "One UI + Watch" },
       { "node": "Java 21 API", "sub": "Spring Boot · JWT" },
