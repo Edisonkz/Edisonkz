@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 44" width="210" height="44" role="img" aria-label="VER PORTAFOLIO ↗">
   <defs>
     <linearGradient id="ctaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#22d3ee"/>
+      <stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#38bdf8"/>
     </linearGradient>
   </defs>
-  <rect x="0.75" y="0.75" width="208.5" height="42.5" rx="21.25" fill="url(#ctaGrad)" stroke="#93c5fd" stroke-opacity="0.8" stroke-width="1.2"/>
-  <g transform="translate(18, 13) scale(0.75)"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm7.9 9h-3a15.4 15.4 0 0 0-1.4-5A8 8 0 0 1 19.9 11zM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8C10.5 6.5 11.2 5.2 12 4zM4.1 13h3c.2 1.8.7 3.5 1.4 5A8 8 0 0 1 4.1 13zm3-2h-3a8 8 0 0 1 4.4-5 15.4 15.4 0 0 0-1.4 5zm4.9 9c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4zm2.3-6H9.7a14 14 0 0 1 0-4h4.6a14 14 0 0 1 0 4zm1.2 4a15.4 15.4 0 0 0 1.4-5h3a8 8 0 0 1-4.4 5z" fill="#030816"/></g>
-  <text x="44" y="26.5" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="11.8" font-weight="700" letter-spacing="1.4" fill="#030816">VER PORTAFOLIO ↗</text>
+  <rect x="0.75" y="0.75" width="208.5" height="42.5" rx="21.25" fill="url(#ctaGrad)" stroke="#bae6fd" stroke-opacity="0.8" stroke-width="1.2"/>
+  <g transform="translate(18, 13) scale(0.75)"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm7.9 9h-3a15.4 15.4 0 0 0-1.4-5A8 8 0 0 1 19.9 11zM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8C10.5 6.5 11.2 5.2 12 4zM4.1 13h3c.2 1.8.7 3.5 1.4 5A8 8 0 0 1 4.1 13zm3-2h-3a8 8 0 0 1 4.4-5 15.4 15.4 0 0 0-1.4 5zm4.9 9c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4zm2.3-6H9.7a14 14 0 0 1 0-4h4.6a14 14 0 0 1 0 4zm1.2 4a15.4 15.4 0 0 0 1.4-5h3a8 8 0 0 1-4.4 5z" fill="#040c1d"/></g>
+  <text x="44" y="26.5" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="11.8" font-weight="700" letter-spacing="1.4" fill="#040c1d">VER PORTAFOLIO ↗</text>
 </svg>

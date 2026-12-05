@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 44" width="140" height="44" role="img" aria-label="LINKEDIN">
   <defs>
     <linearGradient id="ctaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#22d3ee"/>
+      <stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#38bdf8"/>
     </linearGradient>
   </defs>
-  <rect x="0.75" y="0.75" width="138.5" height="42.5" rx="21.25" fill="#091731" stroke="#60a5fa" stroke-opacity="0.42" stroke-width="1.2"/>
-  <g transform="translate(18, 13) scale(0.75)"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z" fill="#22d3ee"/></g>
-  <text x="44" y="26.5" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="11.8" font-weight="700" letter-spacing="1.4" fill="#f8fafc">LINKEDIN</text>
+  <rect x="0.75" y="0.75" width="138.5" height="42.5" rx="21.25" fill="#0b1a36" stroke="#38bdf8" stroke-opacity="0.42" stroke-width="1.2"/>
+  <g transform="translate(18, 13) scale(0.75)"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z" fill="#38bdf8"/></g>
+  <text x="44" y="26.5" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="11.8" font-weight="700" letter-spacing="1.4" fill="#f1f5f9">LINKEDIN</text>
 </svg>

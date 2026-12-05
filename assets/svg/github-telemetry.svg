@@ -2,10 +2,10 @@
   <defs>
     
   <pattern id="bpGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#3b82f6" stroke-opacity="0.08" stroke-width="0.9"/>
-    <circle cx="0" cy="0" r="1.2" fill="#22d3ee" fill-opacity="0.18"/>
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#2563eb" stroke-opacity="0.08" stroke-width="0.9"/>
+    <circle cx="0" cy="0" r="1.2" fill="#38bdf8" fill-opacity="0.18"/>
   </pattern>
-    <linearGradient id="gtBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#030816"/><stop offset="100%" stop-color="#091731"/></linearGradient>
+    <linearGradient id="gtBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#040c1d"/><stop offset="100%" stop-color="#0b1a36"/></linearGradient>
   </defs>
   <style>
     .m { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace; }
@@ -13,60 +13,60 @@
   </style>
   <rect width="1200" height="246" rx="20" fill="url(#gtBg)"/>
   <rect width="1200" height="246" rx="20" fill="url(#bpGrid)"/>
-  <rect x="1" y="1" width="1198" height="244" rx="19" fill="none" stroke="#3b82f6" stroke-opacity="0.26"/>
+  <rect x="1" y="1" width="1198" height="244" rx="19" fill="none" stroke="#2563eb" stroke-opacity="0.26"/>
 
   <!-- Left KPIs -->
-  <text x="34" y="40" class="m" fill="#22d3ee" font-size="11" font-weight="700" letter-spacing="1.8">// TELEMETRÍA DE INGENIERÍA · @EDISONKZ</text>
+  <text x="34" y="40" class="m" fill="#38bdf8" font-size="11" font-weight="700" letter-spacing="1.8">// TELEMETRÍA DE INGENIERÍA · @EDISONKZ</text>
   <g transform="translate(34, 62)">
-    <rect width="260" height="72" rx="14" fill="#061024" stroke="#60a5fa" stroke-opacity="0.3"/>
-    <text x="20" y="36" class="m" fill="#60a5fa" font-size="25" font-weight="800">739+</text>
-    <text x="20" y="57" class="s" fill="#7d93b2" font-size="12">Contribuciones en el último año</text>
+    <rect width="260" height="72" rx="14" fill="#09152b" stroke="#38bdf8" stroke-opacity="0.3"/>
+    <text x="20" y="36" class="m" fill="#38bdf8" font-size="25" font-weight="800">739+</text>
+    <text x="20" y="57" class="s" fill="#9eb3cf" font-size="12">Contribuciones en el último año</text>
   </g>
   <g transform="translate(308, 62)">
-    <rect width="260" height="72" rx="14" fill="#061024" stroke="#34d399" stroke-opacity="0.32"/>
+    <rect width="260" height="72" rx="14" fill="#09152b" stroke="#34d399" stroke-opacity="0.32"/>
     <text x="20" y="36" class="m" fill="#34d399" font-size="25" font-weight="800">101+</text>
-    <text x="20" y="57" class="s" fill="#7d93b2" font-size="12">Tests CI/CD en GlucoVision AI</text>
+    <text x="20" y="57" class="s" fill="#9eb3cf" font-size="12">Tests CI/CD en GlucoVision AI</text>
   </g>
   <g transform="translate(34, 148)">
-    <rect width="260" height="72" rx="14" fill="#061024" stroke="#22d3ee" stroke-opacity="0.3"/>
-    <text x="20" y="36" class="m" fill="#22d3ee" font-size="25" font-weight="800">07</text>
-    <text x="20" y="57" class="s" fill="#7d93b2" font-size="12">Sistemas End-to-End documentados</text>
+    <rect width="260" height="72" rx="14" fill="#09152b" stroke="#38bdf8" stroke-opacity="0.3"/>
+    <text x="20" y="36" class="m" fill="#38bdf8" font-size="25" font-weight="800">07</text>
+    <text x="20" y="57" class="s" fill="#9eb3cf" font-size="12">Sistemas End-to-End documentados</text>
   </g>
   <g transform="translate(308, 148)">
-    <rect width="260" height="72" rx="14" fill="#061024" stroke="#fbbf24" stroke-opacity="0.35"/>
+    <rect width="260" height="72" rx="14" fill="#09152b" stroke="#fbbf24" stroke-opacity="0.35"/>
     <text x="20" y="36" class="m" fill="#fbbf24" font-size="19" font-weight="800">TOP SIC 2026</text>
-    <text x="20" y="57" class="s" fill="#7d93b2" font-size="12">Hackathon Samsung · ISIL</text>
+    <text x="20" y="57" class="s" fill="#9eb3cf" font-size="12">Hackathon Samsung · ISIL</text>
   </g>
 
   <!-- Divider -->
-  <line x1="594" y1="28" x2="594" y2="218" stroke="#3b82f6" stroke-opacity="0.22"/>
+  <line x1="594" y1="28" x2="594" y2="218" stroke="#2563eb" stroke-opacity="0.22"/>
 
   <!-- Right Multi-Segment Stack Bar + Breakdown -->
-  <text x="620" y="40" class="m" fill="#22d3ee" font-size="11" font-weight="700" letter-spacing="1.8">// DISTRIBUCIÓN DE STACK EN PRODUCCIÓN</text>
-  <g transform="translate(620, 62)"><rect x="0" y="0" width="170" height="12" rx="4" fill="#3b82f6"/><rect x="173" y="0" width="148" height="12" rx="4" fill="#22d3ee"/><rect x="324" y="0" width="105" height="12" rx="4" fill="#34d399"/><rect x="432" y="0" width="62" height="12" rx="4" fill="#60a5fa"/><rect x="497" y="0" width="40" height="12" rx="4" fill="#fbbf24"/></g>
+  <text x="620" y="40" class="m" fill="#38bdf8" font-size="11" font-weight="700" letter-spacing="1.8">// DISTRIBUCIÓN DE STACK EN PRODUCCIÓN</text>
+  <g transform="translate(620, 62)"><rect x="0" y="0" width="170" height="12" rx="4" fill="#2563eb"/><rect x="173" y="0" width="148" height="12" rx="4" fill="#38bdf8"/><rect x="324" y="0" width="105" height="12" rx="4" fill="#34d399"/><rect x="432" y="0" width="62" height="12" rx="4" fill="#38bdf8"/><rect x="497" y="0" width="40" height="12" rx="4" fill="#fbbf24"/></g>
   <g transform="translate(620, 94)">
-      <circle cx="6" cy="9" r="4" fill="#3b82f6"/>
-      <text x="20" y="13" class="m" fill="#f8fafc" font-size="11.5" font-weight="600">Java 21 / Spring Boot</text>
-      <text x="540" y="13" text-anchor="end" class="m" fill="#3b82f6" font-size="11.5" font-weight="700">32%</text>
+      <circle cx="6" cy="9" r="4" fill="#2563eb"/>
+      <text x="20" y="13" class="m" fill="#f1f5f9" font-size="11.5" font-weight="600">Java 21 / Spring Boot</text>
+      <text x="540" y="13" text-anchor="end" class="m" fill="#2563eb" font-size="11.5" font-weight="700">32%</text>
     </g>
 <g transform="translate(620, 120)">
-      <circle cx="6" cy="9" r="4" fill="#22d3ee"/>
-      <text x="20" y="13" class="m" fill="#f8fafc" font-size="11.5" font-weight="600">Python / FastAPI &amp; ML</text>
-      <text x="540" y="13" text-anchor="end" class="m" fill="#22d3ee" font-size="11.5" font-weight="700">28%</text>
+      <circle cx="6" cy="9" r="4" fill="#38bdf8"/>
+      <text x="20" y="13" class="m" fill="#f1f5f9" font-size="11.5" font-weight="600">Python / FastAPI &amp; ML</text>
+      <text x="540" y="13" text-anchor="end" class="m" fill="#38bdf8" font-size="11.5" font-weight="700">28%</text>
     </g>
 <g transform="translate(620, 146)">
       <circle cx="6" cy="9" r="4" fill="#34d399"/>
-      <text x="20" y="13" class="m" fill="#f8fafc" font-size="11.5" font-weight="600">TypeScript / Angular &amp; Astro</text>
+      <text x="20" y="13" class="m" fill="#f1f5f9" font-size="11.5" font-weight="600">TypeScript / Angular &amp; Astro</text>
       <text x="540" y="13" text-anchor="end" class="m" fill="#34d399" font-size="11.5" font-weight="700">20%</text>
     </g>
 <g transform="translate(620, 172)">
-      <circle cx="6" cy="9" r="4" fill="#60a5fa"/>
-      <text x="20" y="13" class="m" fill="#f8fafc" font-size="11.5" font-weight="600">Dart / Flutter 3</text>
-      <text x="540" y="13" text-anchor="end" class="m" fill="#60a5fa" font-size="11.5" font-weight="700">12%</text>
+      <circle cx="6" cy="9" r="4" fill="#38bdf8"/>
+      <text x="20" y="13" class="m" fill="#f1f5f9" font-size="11.5" font-weight="600">Dart / Flutter 3</text>
+      <text x="540" y="13" text-anchor="end" class="m" fill="#38bdf8" font-size="11.5" font-weight="700">12%</text>
     </g>
 <g transform="translate(620, 198)">
       <circle cx="6" cy="9" r="4" fill="#fbbf24"/>
-      <text x="20" y="13" class="m" fill="#f8fafc" font-size="11.5" font-weight="600">SQL / Docker / CI-CD</text>
+      <text x="20" y="13" class="m" fill="#f1f5f9" font-size="11.5" font-weight="600">SQL / Docker / CI-CD</text>
       <text x="540" y="13" text-anchor="end" class="m" fill="#fbbf24" font-size="11.5" font-weight="700">8%</text>
     </g>
 </svg>

@@ -672,7 +672,7 @@ writeSvg('footer.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120
 // ============================================================================
 // 8. AUTO-GENERATE README.md (Zero stray blue underscores, balanced 1 + 2×3)
 // ============================================================================
-const V = '3';
+const V = '4';
 const sysRows = [];
 for (let i = 0; i < profile.systems.length; i += 2) {
   const a = profile.systems[i];

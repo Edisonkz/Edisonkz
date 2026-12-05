@@ -1,19 +1,19 @@
 {
-  "name": "Midnight Sapphire Blueprint",
+  "name": "Luminous Midnight Sapphire Blueprint",
   "palette": {
-    "bgDeep": "#030816",
-    "bgSurface": "#061024",
-    "bgCard": "#091731",
-    "bgCardAlt": "#0d1f40",
-    "primary": "#3b82f6",
-    "primaryBright": "#60a5fa",
-    "ice": "#93c5fd",
-    "aqua": "#22d3ee",
+    "bgDeep": "#040c1d",
+    "bgSurface": "#09152b",
+    "bgCard": "#0b1a36",
+    "bgCardAlt": "#0e1f3d",
+    "primary": "#2563eb",
+    "primaryBright": "#38bdf8",
+    "ice": "#bae6fd",
+    "aqua": "#38bdf8",
     "emerald": "#34d399",
     "gold": "#fbbf24",
-    "textPrimary": "#f8fafc",
+    "textPrimary": "#f1f5f9",
     "textSecondary": "#cbd5e1",
-    "textMuted": "#7d93b2",
-    "border": "#3b82f6"
+    "textMuted": "#9eb3cf",
+    "border": "#38bdf8"
   }
 }

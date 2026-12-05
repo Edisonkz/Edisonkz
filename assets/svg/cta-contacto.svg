@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 142 44" width="142" height="44" role="img" aria-label="CONTACTO">
   <defs>
     <linearGradient id="ctaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#22d3ee"/>
+      <stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#38bdf8"/>
     </linearGradient>
   </defs>
-  <rect x="0.75" y="0.75" width="140.5" height="42.5" rx="21.25" fill="#091731" stroke="#60a5fa" stroke-opacity="0.42" stroke-width="1.2"/>
-  <g transform="translate(18, 13) scale(0.75)"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm2.5 4.2 3.3 2.8-3.3 2.8 1.3 1.5 5-4.3-5-4.3-1.3 1.5zM12 15h6v-2h-6v2z" fill="#22d3ee"/></g>
-  <text x="44" y="26.5" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="11.8" font-weight="700" letter-spacing="1.4" fill="#f8fafc">CONTACTO</text>
+  <rect x="0.75" y="0.75" width="140.5" height="42.5" rx="21.25" fill="#0b1a36" stroke="#38bdf8" stroke-opacity="0.42" stroke-width="1.2"/>
+  <g transform="translate(18, 13) scale(0.75)"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm2.5 4.2 3.3 2.8-3.3 2.8 1.3 1.5 5-4.3-5-4.3-1.3 1.5zM12 15h6v-2h-6v2z" fill="#38bdf8"/></g>
+  <text x="44" y="26.5" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="11.8" font-weight="700" letter-spacing="1.4" fill="#f1f5f9">CONTACTO</text>
 </svg>
