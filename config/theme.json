@@ -1,0 +1,19 @@
+{
+  "name": "Midnight Sapphire Blueprint",
+  "palette": {
+    "bgDeep": "#030816",
+    "bgSurface": "#061024",
+    "bgCard": "#091731",
+    "bgCardAlt": "#0d1f40",
+    "primary": "#3b82f6",
+    "primaryBright": "#60a5fa",
+    "ice": "#93c5fd",
+    "aqua": "#22d3ee",
+    "emerald": "#34d399",
+    "gold": "#fbbf24",
+    "textPrimary": "#f8fafc",
+    "textSecondary": "#cbd5e1",
+    "textMuted": "#7d93b2",
+    "border": "#3b82f6"
+  }
+}

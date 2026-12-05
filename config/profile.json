@@ -1,0 +1,114 @@
+{
+  "fullName": "Edison Edgar Sivipaucar Quispe",
+  "handle": "Edisonkz",
+  "location": "Lima, Perú (UTC-5)",
+  "portfolioUrl": "https://edisonkz.netlify.app",
+  "linkedinUrl": "https://www.linkedin.com/in/edison-edgar-sivipaucar-quispe-a9693b270",
+  "email": "edisonedgarsivipaucarquispe@gmail.com",
+  "hero": {
+    "eyebrow": "EDISON EDGAR SIVIPAUCAR QUISPE · ARQUITECTURA E2E & IA EN PRODUCCIÓN",
+    "line1": "SOFTWARE &",
+    "line2": "SOLUTIONS",
+    "line3": "ARCHITECT",
+    "subtitle1": "No solo entreno modelos: diseño la arquitectura, integro IA en APIs reales",
+    "subtitle2": "y levanto sistemas completos End-to-End en producción.",
+    "metrics": [
+      { "value": "07", "label": "SISTEMAS E2E", "tone": "primaryBright" },
+      { "value": "739+", "label": "CONTRIBUCIONES", "tone": "aqua" },
+      { "value": "101+", "label": "TESTS CI/CD", "tone": "emerald" },
+      { "value": "TOP SIC", "label": "HACKATHON 2026", "tone": "gold" }
+    ]
+  },
+  "flagship": {
+    "code": "01",
+    "badge": "★ TOP PROYECTO · HACKATHON SAMSUNG INNOVATION CAMPUS 2026",
+    "title": "GlucoVision AI — Copiloto Cardiometabólico End-to-End",
+    "url": "https://edisonkz.netlify.app/sistemas/glucovision",
+    "repoLabel": "github.com/Edisonkz/GlucoVision-AI · Google Cloud Run",
+    "desc1": "Mi proyecto más importante y uno de los mejores de la Hackathon SIC 2026 (ISIL). Ecosistema clínico preventivo desplegado",
+    "desc2": "en Google Cloud Run + Cloud SQL PG16 con IA explicable, RapidOCR (ONNX), Copiloto Lumi (Gemini + ElevenLabs) y Galaxy Watch.",
+    "metric": "101+ pruebas CI/CD (75 Flutter + 26 Spring Boot + pytest) · 97.1% seguridad diabetes · Flyway V1–V3",
+    "pipeline": [
+      { "node": "Flutter 3", "sub": "One UI + Watch" },
+      { "node": "Java 21 API", "sub": "Spring Boot · JWT" },
+      { "node": "FastAPI ML", "sub": "RF + SHAP + OCR" },
+      { "node": "Cloud Run", "sub": "PG16 + Gemini" }
+    ],
+    "tags": ["Flutter 3", "Java 21", "Spring Boot", "FastAPI", "RandomForest + SHAP", "RapidOCR", "Gemini", "Cloud Run"]
+  },
+  "systems": [
+    {
+      "file": "sys-02.svg",
+      "code": "02",
+      "badge": "OPEN SOURCE · CLEAN ARCH",
+      "title": "FhashMusic Studio v2",
+      "url": "https://github.com/Edisonkz/FhashMusic",
+      "desc1": "Plataforma musical full-stack con Angular 21 (Signals, OnPush)",
+      "desc2": "y backend FastAPI en 4 capas con caché TTL, SQLite y FFmpeg.",
+      "metric": "21 pruebas automatizadas · GitHub Actions CI · MP3 320kbps",
+      "tags": ["Angular 21", "FastAPI", "TypeScript", "SQLite", "FFmpeg"]
+    },
+    {
+      "file": "sys-03.svg",
+      "code": "03",
+      "badge": "CLOUD OCI · MODULAR",
+      "title": "Plataforma Empresarial Inteligente",
+      "url": "https://edisonkz.netlify.app/sistemas/plataforma-empresarial",
+      "desc1": "Ecosistema modular desacoplando lógica transaccional Spring Boot",
+      "desc2": "de pipelines de inferencia predictiva en Python FastAPI sobre OCI.",
+      "metric": "Clean Architecture · JWT RBAC · Docker + Nginx SSL",
+      "tags": ["Spring Boot", "FastAPI", "Angular", "Docker", "Oracle OCI"]
+    },
+    {
+      "file": "sys-04.svg",
+      "code": "04",
+      "badge": "SAAS · OFFLINE-FIRST",
+      "title": "ProjectFlow SaaS Multi-Tenant",
+      "url": "https://edisonkz.netlify.app/sistemas/projectflow",
+      "desc1": "Workspace colaborativo Angular PWA offline-first con sincronización",
+      "desc2": "asíncrona, chat contextual WebSockets por tarea y asistente IA.",
+      "metric": "Aislamiento Multi-Tenant · Service Workers · Tiempo Real",
+      "tags": ["Angular PWA", "Spring Boot", "WebSockets", "PostgreSQL"]
+    },
+    {
+      "file": "sys-05.svg",
+      "code": "05",
+      "badge": "BIOMETRÍA · MOBILE",
+      "title": "Control de Acceso Biométrico",
+      "url": "https://edisonkz.netlify.app/sistemas/control-acceso",
+      "desc1": "Validación híbrida combinando códigos QR dinámicos criptográficos",
+      "desc2": "con reconocimiento facial en tiempo real y cliente Android nativo.",
+      "metric": "Doble factor anti-suplantación · Auditoría PostgreSQL",
+      "tags": ["Java", "Spring Boot", "Android", "Computer Vision", "JWT"]
+    },
+    {
+      "file": "sys-06.svg",
+      "code": "06",
+      "badge": "ML SERVING · ASYNC",
+      "title": "Backend de Inferencia IA & NLP",
+      "url": "https://edisonkz.netlify.app/sistemas/inferencia-ia",
+      "desc1": "Motor asíncrono en Python FastAPI para servir modelos de lenguaje",
+      "desc2": "y analítica predictiva con validación Pydantic y baja latencia.",
+      "metric": "Contratos OpenAPI · Contenedores ligeros · PyTorch & Sklearn",
+      "tags": ["Python", "FastAPI", "PyTorch", "Scikit-Learn", "Docker"]
+    },
+    {
+      "file": "sys-07.svg",
+      "code": "07",
+      "badge": "RETAIL · ACID",
+      "title": "Inventarios Multitienda ACID",
+      "url": "https://edisonkz.netlify.app/sistemas/inventarios-multitienda",
+      "desc1": "Control de stock multi-almacén con transacciones ACID en tiempo real,",
+      "desc2": "transferencias entre sucursales y auditoría histórica completa.",
+      "metric": "Cero sobreventa · Clean Architecture · Reportes operativos",
+      "tags": ["Java", "Spring Boot", "Clean Arch", "PostgreSQL", "Docker"]
+    }
+  ],
+  "languages": [
+    { "name": "Java 21 / Spring Boot", "pct": 32, "tone": "primary" },
+    { "name": "Python / FastAPI & ML", "pct": 28, "tone": "aqua" },
+    { "name": "TypeScript / Angular & Astro", "pct": 20, "tone": "emerald" },
+    { "name": "Dart / Flutter 3", "pct": 12, "tone": "primaryBright" },
+    { "name": "SQL / Docker / CI-CD", "pct": 8, "tone": "gold" }
+  ]
+}
