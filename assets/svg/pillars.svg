@@ -1,44 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Qué construyo - Arquitectura End-to-End">
-  <rect width="1200" height="320" rx="18" fill="#05070f" stroke="#ffffff" stroke-opacity="0.12"/>
-  <text x="40" y="44" fill="#38bdf8" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="2">// QUÉ CONSTRUYO</text>
-  <text x="40" y="82" fill="#e9edf7" font-family="system-ui, sans-serif" font-size="32" font-weight="800">DESARROLLO DE SOFTWARE <tspan fill="#38bdf8">END-TO-END</tspan></text>
-
-  <!-- Card 1 -->
-  <rect x="40" y="108" width="356" height="180" rx="14" fill="#0b0f1c" stroke="#4ade80" stroke-opacity="0.4"/>
-  <rect x="40" y="108" width="356" height="30" rx="14" fill="#101526"/>
-  <circle cx="60" cy="123" r="4.5" fill="#ff5f57"/>
-  <circle cx="75" cy="123" r="4.5" fill="#febc2e"/>
-  <circle cx="90" cy="123" r="4.5" fill="#28c840"/>
-  <text x="110" y="127" fill="#8b93a8" font-family="ui-monospace, Consolas, monospace" font-size="11">backend.sh</text>
-  <text x="60" y="164" fill="#4ade80" font-family="ui-monospace, Consolas, monospace" font-size="12">$ spring-boot --clean-arch</text>
-  <text x="60" y="196" fill="#e9edf7" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Sistemas &amp; E-Commerce</text>
-  <text x="60" y="222" fill="#8b93a8" font-family="system-ui, sans-serif" font-size="13">Levantamiento de sistemas reales,</text>
-  <text x="60" y="242" fill="#8b93a8" font-family="system-ui, sans-serif" font-size="13">E-Commerce, Spring Boot y FastAPI con</text>
-  <text x="60" y="262" fill="#8b93a8" font-family="system-ui, sans-serif" font-size="13">Clean Architecture, JWT y ACID.</text>
-
-  <!-- Card 2 -->
-  <rect x="422" y="108" width="356" height="180" rx="14" fill="#0b0f1c" stroke="#a78bfa" stroke-opacity="0.45"/>
-  <rect x="422" y="108" width="356" height="30" rx="14" fill="#101526"/>
-  <circle cx="442" cy="123" r="4.5" fill="#ff5f57"/>
-  <circle cx="457" cy="123" r="4.5" fill="#febc2e"/>
-  <circle cx="472" cy="123" r="4.5" fill="#28c840"/>
-  <text x="492" y="127" fill="#8b93a8" font-family="ui-monospace, Consolas, monospace" font-size="11">samsung_sic.py</text>
-  <text x="442" y="164" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="12">$ python -m sic.ml_bigdata</text>
-  <text x="442" y="196" fill="#e9edf7" font-family="system-ui, sans-serif" font-size="17" font-weight="700">IA, ML &amp; Big Data (SIC)</text>
-  <text x="442" y="222" fill="#8b93a8" font-family="system-ui, sans-serif" font-size="13">Samsung Innovation Campus: modelos</text>
-  <text x="442" y="242" fill="#8b93a8" font-family="system-ui, sans-serif" font-size="13">Machine Learning, Big Data, RAG</text>
-  <text x="442" y="262" fill="#8b93a8" font-family="system-ui, sans-serif" font-size="13">con LangChain, PyTorch y FastAPI.</text>
-
-  <!-- Card 3 -->
-  <rect x="804" y="108" width="356" height="180" rx="14" fill="#0b0f1c" stroke="#38bdf8" stroke-opacity="0.45"/>
-  <rect x="804" y="108" width="356" height="30" rx="14" fill="#101526"/>
-  <circle cx="824" cy="123" r="4.5" fill="#ff5f57"/>
-  <circle cx="839" cy="123" r="4.5" fill="#febc2e"/>
-  <circle cx="854" cy="123" r="4.5" fill="#28c840"/>
-  <text x="874" y="127" fill="#8b93a8" font-family="ui-monospace, Consolas, monospace" font-size="11">cloud_saas.sh</text>
-  <text x="824" y="164" fill="#38bdf8" font-family="ui-monospace, Consolas, monospace" font-size="12">$ docker compose up --oci</text>
-  <text x="824" y="196" fill="#e9edf7" font-family="system-ui, sans-serif" font-size="17" font-weight="700">SaaS, PWA &amp; Cloud OCI</text>
-  <text x="824" y="222" fill="#8b93a8" font-family="system-ui, sans-serif" font-size="13">Clientes Angular PWA offline-first y React,</text>
-  <text x="824" y="242" fill="#8b93a8" font-family="system-ui, sans-serif" font-size="13">contenedores Docker y despliegue CI/CD</text>
-  <text x="824" y="262" fill="#8b93a8" font-family="system-ui, sans-serif" font-size="13">en Oracle Cloud Infrastructure (OCI).</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Qué construyo — Arquitectura End-to-End, IA en Producción y Cloud CI/CD">
+  <defs>
+    
+  <pattern id="hex" width="44" height="76" patternUnits="userSpaceOnUse">
+    <g fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1">
+      <path d="M22 50L0 38L0 13L22 0L44 13L44 38L22 50L22 76"/>
+      <path d="M22 0L22 25L0 38L0 63L22 76L44 63L44 38L22 25"/>
+    </g>
+  </pattern>
+    <linearGradient id="bgP" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#050811"/><stop offset="100%" stop-color="#0a1224"/></linearGradient>
+    <radialGradient id="gP" cx="50%" cy="0%" r="70%"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .m { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace; }
+    .s { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="1200" height="320" rx="18" fill="url(#bgP)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#hex)" opacity="0.6"/>
+  <rect width="1200" height="320" rx="18" fill="url(#gP)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#38bdf8" stroke-opacity="0.16"/>
+  <text x="34" y="42" class="m" fill="#38bdf8" font-size="11" font-weight="600" letter-spacing="2">// ~/CAPACIDADES · INGENIERÍA END-TO-END</text>
+  <text x="34" y="72" class="s" fill="#f8fafc" font-size="25" font-weight="800">Qué construyo <tspan fill="#38bdf8">de punta a punta</tspan></text>
+  <g transform="translate(32, 92)">
+      <rect width="368" height="202" rx="14" fill="#09101f" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2"/>
+      <line x1="20" y1="1" x2="348" y2="1" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5"/>
+      <rect x="22" y="22" width="38" height="38" rx="10" fill="#0d1a30" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <g transform="translate(31, 31) scale(0.84)"><path d="M12 2 2 7l10 5 10-5-10-5zm0 8.5L4.2 6.6 2 7.7l10 5 10-5-2.2-1.1L12 10.5zm0 5L4.2 11.6 2 12.7l10 5 10-5-2.2-1.1L12 15.5z" fill="#38bdf8"/></g>
+      <text x="346" y="38" text-anchor="end" class="m" fill="#38bdf8" fill-opacity="0.55" font-size="11" font-weight="700">01</text>
+      <text x="22" y="88" class="s" fill="#f8fafc" font-size="18" font-weight="700">Arquitectura End-to-End</text>
+      <text x="22" y="116" class="s" fill="#9fb2c9" font-size="13">Diseño e implemento sistemas completos bajo</text>
+      <text x="22" y="135" class="s" fill="#9fb2c9" font-size="13">Clean Architecture, SOLID y ACID en Java 21</text>
+      <text x="22" y="154" class="s" fill="#9fb2c9" font-size="13">Spring Boot, FastAPI, Angular y Flutter 3.</text>
+      <text x="22" y="184" class="m" fill="#38bdf8" font-size="10.5" font-weight="600" letter-spacing="1">JAVA 21 · FASTAPI · FLUTTER</text>
+    </g>
+<g transform="translate(416, 92)">
+      <rect width="368" height="202" rx="14" fill="#09101f" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2"/>
+      <line x1="20" y1="1" x2="348" y2="1" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5"/>
+      <rect x="22" y="22" width="38" height="38" rx="10" fill="#0d1a30" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <g transform="translate(31, 31) scale(0.84)"><path d="M9 2h2v3H9V2zm4 0h2v3h-2V2zM9 19h2v3H9v-3zm4 0h2v3h-2v-3zM2 9h3v2H2V9zm0 4h3v2H2v-2zm17-4h3v2h-3V9zm0 4h3v2h-3v-2zM7 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm2 4v6h6V9H9z" fill="#38bdf8"/></g>
+      <text x="346" y="38" text-anchor="end" class="m" fill="#38bdf8" fill-opacity="0.55" font-size="11" font-weight="700">02</text>
+      <text x="22" y="88" class="s" fill="#f8fafc" font-size="18" font-weight="700">IA Integrada en Producción</text>
+      <text x="22" y="116" class="s" fill="#9fb2c9" font-size="13">Llevo modelos del notebook a APIs reales:</text>
+      <text x="22" y="135" class="s" fill="#9fb2c9" font-size="13">RandomForest + TreeSHAP, PyTorch, RapidOCR</text>
+      <text x="22" y="154" class="s" fill="#9fb2c9" font-size="13">y copilotos conversacionales con Gemini.</text>
+      <text x="22" y="184" class="m" fill="#38bdf8" font-size="10.5" font-weight="600" letter-spacing="1">ML · TREESHAP · OCR · GEMINI</text>
+    </g>
+<g transform="translate(800, 92)">
+      <rect width="368" height="202" rx="14" fill="#09101f" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2"/>
+      <line x1="20" y1="1" x2="348" y2="1" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5"/>
+      <rect x="22" y="22" width="38" height="38" rx="10" fill="#0d1a30" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <g transform="translate(31, 31) scale(0.84)"><path d="M6.5 19h11a4.5 4.5 0 0 0 .9-8.9A6 6 0 0 0 6.7 8.4 4.5 4.5 0 0 0 6.5 19z" fill="#38bdf8"/></g>
+      <text x="346" y="38" text-anchor="end" class="m" fill="#38bdf8" fill-opacity="0.55" font-size="11" font-weight="700">03</text>
+      <text x="22" y="88" class="s" fill="#f8fafc" font-size="18" font-weight="700">Cloud, Docker &amp; CI/CD</text>
+      <text x="22" y="116" class="s" fill="#9fb2c9" font-size="13">Contenerización reproducible y pipelines</text>
+      <text x="22" y="135" class="s" fill="#9fb2c9" font-size="13">automatizados con GitHub Actions, Flyway,</text>
+      <text x="22" y="154" class="s" fill="#9fb2c9" font-size="13">Google Cloud Run, Cloud SQL y Oracle OCI.</text>
+      <text x="22" y="184" class="m" fill="#38bdf8" font-size="10.5" font-weight="600" letter-spacing="1">DOCKER · CLOUD RUN · OCI · CI</text>
+    </g>
 </svg>

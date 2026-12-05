@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 44" width="136" height="44" role="img" aria-label="SISTEMAS">
+  <defs>
+    <linearGradient id="ctaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="134.5" height="42.5" rx="10" fill="#09101f" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2"/>
+  <g transform="translate(16, 13) scale(0.75)"><path d="M12 2 2 7l10 5 10-5-10-5zm0 8.5L4.2 6.6 2 7.7l10 5 10-5-2.2-1.1L12 10.5zm0 5L4.2 11.6 2 12.7l10 5 10-5-2.2-1.1L12 15.5z" fill="#38bdf8"/></g>
+  <text x="42" y="26.5" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#e2e8f0">SISTEMAS</text>
+</svg>

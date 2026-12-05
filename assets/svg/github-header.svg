@@ -1,6 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="Código en GitHub">
-  <rect width="1200" height="130" rx="18" fill="#05070f" stroke="#ffffff" stroke-opacity="0.12"/>
-  <text x="44" y="48" fill="#38bdf8" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="2">// ~/GITHUB · ACTIVIDAD</text>
-  <text x="44" y="96" fill="#e9edf7" font-family="system-ui, sans-serif" font-size="36" font-weight="800">CÓDIGO EN <tspan fill="#a78bfa">GITHUB</tspan></text>
-  <text x="740" y="74" fill="#8b93a8" font-family="ui-monospace, Consolas, monospace" font-size="13">git log --author="Edisonkz" --oneline</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-label="Código e Impacto en GitHub">
+  <defs>
+    
+  <pattern id="hex" width="44" height="76" patternUnits="userSpaceOnUse">
+    <g fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1">
+      <path d="M22 50L0 38L0 13L22 0L44 13L44 38L22 50L22 76"/>
+      <path d="M22 0L22 25L0 38L0 63L22 76L44 63L44 38L22 25"/>
+    </g>
+  </pattern>
+    <linearGradient id="bgGH" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#050811"/><stop offset="100%" stop-color="#0b1428"/></linearGradient>
+  </defs>
+  <style>
+    .m { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace; }
+    .s { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="1200" height="96" rx="16" fill="url(#bgGH)"/>
+  <rect width="1200" height="96" rx="16" fill="url(#hex)" opacity="0.45"/>
+  <rect x="1" y="1" width="1198" height="94" rx="15" fill="none" stroke="#38bdf8" stroke-opacity="0.18"/>
+  <text x="34" y="38" class="m" fill="#38bdf8" font-size="11" font-weight="600" letter-spacing="2">// ~/GITHUB · ACTIVIDAD E INGENIERÍA</text>
+  <text x="34" y="70" class="s" fill="#f8fafc" font-size="24" font-weight="800">Métricas de <tspan fill="#38bdf8">Construcción &amp; Stack</tspan></text>
 </svg>

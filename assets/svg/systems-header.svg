@@ -1,19 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Sistemas y Arquitecturas">
-  <rect width="1200" height="220" rx="18" fill="#05070f" stroke="#ffffff" stroke-opacity="0.12"/>
-  <text x="44" y="48" fill="#38bdf8" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="2">// ~/SISTEMAS · ARQUITECTURAS EN PRODUCCIÓN</text>
-  <text x="44" y="96" fill="#e9edf7" font-family="system-ui, sans-serif" font-size="40" font-weight="800">SISTEMAS QUE <tspan fill="#38bdf8">DISEÑÉ</tspan></text>
-  <text x="44" y="132" fill="#8b93a8" font-family="system-ui, sans-serif" font-size="16">Plataformas reales con enfoque en microservicios, IA/RAG, SaaS y Clean Architecture.</text>
-  <text x="44" y="182" fill="#4ade80" font-family="ui-monospace, Consolas, monospace" font-size="13">05 ARQUITECTURAS CLAVE   ·   JAVA / SPRING BOOT · PYTHON / FASTAPI · OCI</text>
-
-  <rect x="700" y="28" width="460" height="164" rx="14" fill="#0b0f1c" stroke="#38bdf8" stroke-opacity="0.4"/>
-  <rect x="700" y="28" width="460" height="30" rx="14" fill="#101526"/>
-  <circle cx="720" cy="43" r="4.5" fill="#ff5f57"/>
-  <circle cx="735" cy="43" r="4.5" fill="#febc2e"/>
-  <circle cx="750" cy="43" r="4.5" fill="#28c840"/>
-  <text x="772" y="47" fill="#8b93a8" font-family="ui-monospace, Consolas, monospace" font-size="11">edison@github: ~/sistemas</text>
-  <text x="722" y="84" fill="#4ade80" font-family="ui-monospace, Consolas, monospace" font-size="12">edison@github:~$ ls ~/sistemas</text>
-  <text x="722" y="110" fill="#e9edf7" font-family="ui-monospace, Consolas, monospace" font-size="12">plataforma-empresarial   projectflow-saas</text>
-  <text x="722" y="132" fill="#e9edf7" font-family="ui-monospace, Consolas, monospace" font-size="12">control-acceso-ai        inferencia-nlp</text>
-  <text x="722" y="154" fill="#e9edf7" font-family="ui-monospace, Consolas, monospace" font-size="12">inventarios-multitienda</text>
-  <text x="722" y="178" fill="#38bdf8" font-family="ui-monospace, Consolas, monospace" font-size="12">✓ 5 arquitecturas documentadas en portafolio</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-label="Sistemas y Arquitecturas — 07 proyectos End-to-End">
+  <defs>
+    
+  <pattern id="hex" width="44" height="76" patternUnits="userSpaceOnUse">
+    <g fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1">
+      <path d="M22 50L0 38L0 13L22 0L44 13L44 38L22 50L22 76"/>
+      <path d="M22 0L22 25L0 38L0 63L22 76L44 63L44 38L22 25"/>
+    </g>
+  </pattern>
+    <linearGradient id="bgSH" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#050811"/><stop offset="100%" stop-color="#0b1428"/></linearGradient>
+  </defs>
+  <style>
+    .m { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace; }
+    .s { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="1200" height="132" rx="16" fill="url(#bgSH)"/>
+  <rect width="1200" height="132" rx="16" fill="url(#hex)" opacity="0.5"/>
+  <rect x="1" y="1" width="1198" height="130" rx="15" fill="none" stroke="#38bdf8" stroke-opacity="0.2"/>
+  <text x="34" y="42" class="m" fill="#38bdf8" font-size="11" font-weight="600" letter-spacing="2">// ~/SISTEMAS · ARQUITECTURAS EN PRODUCCIÓN</text>
+  <text x="34" y="78" class="s" fill="#f8fafc" font-size="28" font-weight="800">Sistemas que <tspan fill="#38bdf8">diseñé y desplegué</tspan></text>
+  <text x="34" y="106" class="m" fill="#34d399" font-size="12">✓ 07 arquitecturas End-to-End documentadas · Haz clic en cualquier tarjeta para abrir el caso de estudio</text>
+  <rect x="978" y="44" width="188" height="44" rx="10" fill="#0c192f" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="1072" y="71" text-anchor="middle" class="m" fill="#38bdf8" font-size="12" font-weight="700" letter-spacing="1.2">07 SISTEMAS ↗</text>
 </svg>

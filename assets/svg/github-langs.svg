@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 228" width="588" height="228" role="img" aria-label="Distribución de stack principal">
+  <defs>
+    <linearGradient id="glBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#070c18"/><stop offset="100%" stop-color="#0b1326"/></linearGradient>
+  </defs>
+  <style>
+    .m { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace; }
+  </style>
+  <rect width="588" height="228" rx="16" fill="url(#glBg)"/>
+  <rect x="1" y="1" width="586" height="226" rx="15" fill="none" stroke="#38bdf8" stroke-opacity="0.22"/>
+  <line x1="24" y1="1.2" x2="564" y2="1.2" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="26" y="36" class="m" fill="#38bdf8" font-size="11.5" font-weight="700" letter-spacing="1.4">DISTRIBUCIÓN DE STACK EN PRODUCCIÓN</text>
+  <g transform="translate(26, 58)">
+      <text x="0" y="14" class="m" fill="#e2e8f0" font-size="11.5" font-weight="600">Java 21 / Spring Boot</text>
+      <rect x="246" y="4" width="236" height="10" rx="5" fill="#0f1b31"/>
+      <rect x="246" y="4" width="210" height="10" rx="5" fill="#38bdf8"/>
+      <text x="536" y="14" text-anchor="end" class="m" fill="#94a3b8" font-size="11.5" font-weight="700">32%</text>
+    </g>
+<g transform="translate(26, 90)">
+      <text x="0" y="14" class="m" fill="#e2e8f0" font-size="11.5" font-weight="600">Python / FastAPI &amp; ML</text>
+      <rect x="246" y="4" width="236" height="10" rx="5" fill="#0f1b31"/>
+      <rect x="246" y="4" width="184" height="10" rx="5" fill="#60a5fa"/>
+      <text x="536" y="14" text-anchor="end" class="m" fill="#94a3b8" font-size="11.5" font-weight="700">28%</text>
+    </g>
+<g transform="translate(26, 122)">
+      <text x="0" y="14" class="m" fill="#e2e8f0" font-size="11.5" font-weight="600">TypeScript / Angular &amp; Astro</text>
+      <rect x="246" y="4" width="236" height="10" rx="5" fill="#0f1b31"/>
+      <rect x="246" y="4" width="131" height="10" rx="5" fill="#34d399"/>
+      <text x="536" y="14" text-anchor="end" class="m" fill="#94a3b8" font-size="11.5" font-weight="700">20%</text>
+    </g>
+<g transform="translate(26, 154)">
+      <text x="0" y="14" class="m" fill="#e2e8f0" font-size="11.5" font-weight="600">Dart / Flutter 3</text>
+      <rect x="246" y="4" width="236" height="10" rx="5" fill="#0f1b31"/>
+      <rect x="246" y="4" width="79" height="10" rx="5" fill="#38bdf8"/>
+      <text x="536" y="14" text-anchor="end" class="m" fill="#94a3b8" font-size="11.5" font-weight="700">12%</text>
+    </g>
+<g transform="translate(26, 186)">
+      <text x="0" y="14" class="m" fill="#e2e8f0" font-size="11.5" font-weight="600">SQL / Docker / CI-CD</text>
+      <rect x="246" y="4" width="236" height="10" rx="5" fill="#0f1b31"/>
+      <rect x="246" y="4" width="53" height="10" rx="5" fill="#fbbf24"/>
+      <text x="536" y="14" text-anchor="end" class="m" fill="#94a3b8" font-size="11.5" font-weight="700">8%</text>
+    </g>
+</svg>
