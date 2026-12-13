@@ -1,19 +1,20 @@
 {
-  "name": "Luminous Midnight Sapphire Blueprint",
+  "name": "Deep Space Obsidian Architecture",
   "palette": {
-    "bgDeep": "#040c1d",
-    "bgSurface": "#09152b",
-    "bgCard": "#0b1a36",
-    "bgCardAlt": "#0e1f3d",
-    "primary": "#2563eb",
-    "primaryBright": "#38bdf8",
-    "ice": "#bae6fd",
-    "aqua": "#38bdf8",
-    "emerald": "#34d399",
-    "gold": "#fbbf24",
-    "textPrimary": "#f1f5f9",
-    "textSecondary": "#cbd5e1",
-    "textMuted": "#9eb3cf",
-    "border": "#38bdf8"
+    "bgDeep": "#010512",
+    "bgSurface": "#030b1e",
+    "bgCard": "#07142b",
+    "bgCardAlt": "#0c1f40",
+    "primary": "#1474ff",
+    "primaryBright": "#00d8ff",
+    "violet": "#956bff",
+    "ice": "#e0f6ff",
+    "aqua": "#00d8ff",
+    "emerald": "#00e6a8",
+    "gold": "#ffb703",
+    "textPrimary": "#f5f9ff",
+    "textSecondary": "#aec0d6",
+    "textMuted": "#7a91ad",
+    "border": "#00d8ff"
   }
 }

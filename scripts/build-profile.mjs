@@ -37,6 +37,7 @@ const ICONS = {
   layers: 'M12 2 2 7l10 5 10-5-10-5zm0 8.5L4.2 6.6 2 7.7l10 5 10-5-2.2-1.1L12 10.5zm0 5L4.2 11.6 2 12.7l10 5 10-5-2.2-1.1L12 15.5z',
   linkedin: 'M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z',
   mail: 'M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 2v.4l8 5.2 8-5.2V6H4zm16 12V8.8l-7.45 4.85a1 1 0 0 1-1.1 0L4 8.8V18h16z',
+  whatsapp: 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z',
   terminal: 'M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm2.5 4.2 3.3 2.8-3.3 2.8 1.3 1.5 5-4.3-5-4.3-1.3 1.5zM12 15h6v-2h-6v2z',
   cpu: 'M9 2h2v3H9V2zm4 0h2v3h-2V2zM9 19h2v3H9v-3zm4 0h2v3h-2v-3zM2 9h3v2H2V9zm0 4h3v2H2v-2zm17-4h3v2h-3V9zm0 4h3v2h-3v-2zM7 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm2 4v6h6V9H9z',
   cloud: 'M6.5 19h11a4.5 4.5 0 0 0 .9-8.9A6 6 0 0 0 6.7 8.4 4.5 4.5 0 0 0 6.5 19z',
@@ -128,18 +129,33 @@ function writeSvg(name, content) {
     <clipPath id="k3"><rect x="52" y="250" width="600" height="82"/></clipPath>
     ${BLUEPRINT_GRID}
     <linearGradient id="bgMain" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="${C.bgDeep}"/><stop offset="55%" stop-color="${C.bgSurface}"/><stop offset="100%" stop-color="${C.bgCard}"/>
+      <stop offset="0%" stop-color="${C.bgDeep}"/><stop offset="55%" stop-color="${C.bgDeep}"/><stop offset="100%" stop-color="${C.bgSurface}"/>
     </linearGradient>
-    <radialGradient id="orbGlow" cx="76%" cy="46%" r="36%">
-      <stop offset="0%" stop-color="${C.primary}" stop-opacity="0.34"/>
-      <stop offset="48%" stop-color="${C.aqua}" stop-opacity="0.12"/>
+    <radialGradient id="volTL" cx="0%" cy="0%" r="48%">
+      <stop offset="0%" stop-color="${C.aqua}" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="${C.primary}" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="${C.bgDeep}" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="leftGlow" cx="12%" cy="18%" r="44%">
-      <stop offset="0%" stop-color="${C.aqua}" stop-opacity="0.18"/><stop offset="100%" stop-color="${C.aqua}" stop-opacity="0"/>
+    <radialGradient id="volBR" cx="100%" cy="92%" r="46%">
+      <stop offset="0%" stop-color="${C.aqua}" stop-opacity="0.4"/>
+      <stop offset="38%" stop-color="${C.primary}" stop-opacity="0.26"/>
+      <stop offset="76%" stop-color="${C.violet}" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="${C.bgDeep}" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbGlow" cx="76%" cy="46%" r="34%">
+      <stop offset="0%" stop-color="${C.primary}" stop-opacity="0.36"/>
+      <stop offset="48%" stop-color="${C.aqua}" stop-opacity="0.14"/>
+      <stop offset="78%" stop-color="${C.violet}" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="${C.bgDeep}" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leftGlow" cx="12%" cy="18%" r="40%">
+      <stop offset="0%" stop-color="${C.aqua}" stop-opacity="0.14"/><stop offset="100%" stop-color="${C.aqua}" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="sapphireGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="${C.ice}"/><stop offset="50%" stop-color="${C.primaryBright}"/><stop offset="100%" stop-color="${C.aqua}"/>
+      <stop offset="0%" stop-color="${C.primary}"/><stop offset="52%" stop-color="${C.aqua}"/><stop offset="100%" stop-color="${C.ice}"/>
+    </linearGradient>
+    <linearGradient id="horizonWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="${C.aqua}"/><stop offset="52%" stop-color="${C.primary}"/><stop offset="100%" stop-color="${C.violet}"/>
     </linearGradient>
     <linearGradient id="radarCone" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="${C.aqua}" stop-opacity="0.35"/><stop offset="100%" stop-color="${C.primary}" stop-opacity="0"/>
@@ -187,9 +203,22 @@ function writeSvg(name, content) {
   <g clip-path="url(#card)">
     <rect width="1200" height="594" fill="url(#bgMain)"/>
     <rect width="1200" height="594" fill="url(#bpGrid)"/>
+    <!-- Volumetric Corner Light Waves matching Deep Space Portfolio -->
+    <path d="M-20 -20 L380 -20 C 250 110, 140 215, -20 340 Z" fill="url(#volTL)"/>
+    <path d="M1220 320 C 1060 375, 965 480, 910 594 L1220 594 Z" fill="url(#volBR)"/>
+    <path d="M-20 340 C 140 215, 250 110, 380 -20" fill="none" stroke="url(#sapphireGrad)" stroke-opacity="0.65" stroke-width="1.5"/>
+    <path d="M910 594 C 965 480, 1060 375, 1220 320" fill="none" stroke="url(#horizonWave)" stroke-opacity="0.82" stroke-width="1.8"/>
     <rect width="1200" height="594" fill="url(#leftGlow)"/>
     <rect width="1200" height="594" fill="url(#orbGlow)"/>
     <rect x="1" y="1" width="1198" height="592" rx="19" fill="none" stroke="${C.primary}" stroke-opacity="0.28" stroke-width="1.2"/>
+
+    <!-- Official EK Hex-Architectural Brand Mark -->
+    <g transform="translate(56, 30) scale(0.86)">
+      <path d="M20 3L35 11.5V28.5L20 37L5 28.5V11.5L20 3Z" stroke="${C.aqua}" stroke-width="2" stroke-opacity="0.55" fill="${C.bgCard}"/>
+      <path d="M11 12.5H20.5V16H14.8V18.6H19.5V21.8H14.8V24.4H20.5V27.8H11V12.5Z" fill="${C.aqua}"/>
+      <path d="M22.5 12.5H26V18.8L30.8 12.5H34.6L29.1 19.6L35 27.8H30.9L26 20.8V27.8H22.5V12.5Z" fill="${C.violet}"/>
+    </g>
+    <text x="98" y="51" class="s" fill="${C.textPrimary}" font-size="14" font-weight="700">Edison <tspan fill="${C.aqua}">Sivipaucar</tspan></text>
 
     <!-- Blueprint Corner Brackets -->
     <path d="M18 42 V18 H42 M1158 18 H1182 V42 M18 508 V526 H42 M1158 526 H1182 V508" fill="none" stroke="${C.aqua}" stroke-opacity="0.55" stroke-width="1.5"/>
@@ -199,9 +228,9 @@ function writeSvg(name, content) {
 
     <!-- Top Blueprint Telemetry Bar -->
     <g class="fade" style="animation-delay:0.1s">
-      <circle cx="66" cy="70" r="4" fill="${C.emerald}" class="pulse"/>
-      <text x="80" y="74" class="m" fill="${C.aqua}" font-size="11.5" font-weight="600" letter-spacing="1.8">${esc(h.eyebrow)}</text>
-      <text x="1152" y="74" text-anchor="end" class="m" fill="${C.textMuted}" font-size="10.5" letter-spacing="1.4">LAT -12.04° · LON -77.04° · LIMA, PE · <tspan fill="${C.emerald}" font-weight="700">● ONLINE</tspan></text>
+      <circle cx="64" cy="84" r="3.5" fill="${C.emerald}" class="pulse"/>
+      <text x="76" y="88" class="m" fill="${C.aqua}" font-size="11" font-weight="600" letter-spacing="1.7">${esc(h.eyebrow)}</text>
+      <text x="1152" y="51" text-anchor="end" class="m" fill="${C.textMuted}" font-size="10.5" letter-spacing="1.4">LAT -12.04° · LON -77.04° · LIMA, PE · <tspan fill="${C.emerald}" font-weight="700">● ONLINE</tspan></text>
     </g>
 
     <!-- LEFT: Bold Architectural Typography -->
@@ -214,7 +243,7 @@ function writeSvg(name, content) {
           <text x="58" y="240" font-size="62" fill="url(#sapphireGrad)" clip-path="url(#revSol)">${esc(h.line2)}</text>
         </g>
       </g>
-      <g clip-path="url(#k3)"><text x="58" y="312" class="rise" style="animation-delay:0.2s" font-size="62" fill="${C.textPrimary}">${esc(h.line3)} <tspan fill="${C.primaryBright}">E2E</tspan></text></g>
+      <g clip-path="url(#k3)"><text x="58" y="312" class="rise" style="animation-delay:0.2s" font-size="62" fill="url(#sapphireGrad)">${esc(h.line3)}</text></g>
     </g>
 
     <g class="fade" style="animation-delay:0.38s">
@@ -319,28 +348,31 @@ function writeSvg(name, content) {
 // ============================================================================
 // 2. AEROSPACE CAPSULE CTA BUTTONS (Pill rx=22, crisp envelope mail icon!)
 // ============================================================================
-function makeCta(file, label, width, icPath, primary = false) {
-  const fill = primary ? 'url(#ctaGrad)' : C.bgCard;
-  const stroke = primary ? C.ice : C.primaryBright;
-  const textFill = primary ? C.bgDeep : C.textPrimary;
-  const iconFill = primary ? C.bgDeep : C.aqua;
+function makeCta(file, label, width, icPath, variant = 'default') {
+  const isPrimary = variant === 'primary';
+  const isWhatsApp = variant === 'whatsapp';
+  const fill = isPrimary ? 'url(#ctaGrad)' : isWhatsApp ? '#062620' : C.bgCard;
+  const stroke = isPrimary ? C.aqua : isWhatsApp ? C.emerald : C.primaryBright;
+  const textFill = isPrimary ? '#ffffff' : isWhatsApp ? C.emerald : C.textPrimary;
+  const iconFill = isPrimary ? '#ffffff' : isWhatsApp ? C.emerald : C.aqua;
   writeSvg(file, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} 44" width="${width}" height="44" role="img" aria-label="${esc(label)}">
   <defs>
     <linearGradient id="ctaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="${C.primaryBright}"/><stop offset="100%" stop-color="${C.aqua}"/>
+      <stop offset="0%" stop-color="${C.primary}"/><stop offset="100%" stop-color="${C.aqua}"/>
     </linearGradient>
   </defs>
-  <rect x="0.75" y="0.75" width="${width - 1.5}" height="42.5" rx="21.25" fill="${fill}" stroke="${stroke}" stroke-opacity="${primary ? '0.8' : '0.42'}" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="${width - 1.5}" height="42.5" rx="21.25" fill="${fill}" stroke="${stroke}" stroke-opacity="${isPrimary ? '0.75' : isWhatsApp ? '0.68' : '0.38'}" stroke-width="1.2"/>
   <g transform="translate(18, 13) scale(0.75)"><path d="${icPath}" fill="${iconFill}"/></g>
-  <text x="44" y="26.5" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="11.8" font-weight="700" letter-spacing="1.4" fill="${textFill}">${esc(label)}</text>
+  <text x="44" y="26.5" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="${textFill}">${esc(label)}</text>
 </svg>`);
 }
 
-makeCta('cta-portafolio.svg', 'VER PORTAFOLIO ↗', 210, ICONS.globe, true);
-makeCta('cta-sistemas.svg', 'SISTEMAS', 140, ICONS.layers, false);
-makeCta('cta-linkedin.svg', 'LINKEDIN', 140, ICONS.linkedin, false);
-makeCta('cta-email.svg', 'EMAIL', 116, ICONS.mail, false);
-makeCta('cta-contacto.svg', 'CONTACTO', 142, ICONS.terminal, false);
+makeCta('cta-portafolio.svg', 'VER PORTAFOLIO ↗', 206, ICONS.globe, 'primary');
+makeCta('cta-sistemas.svg', 'SISTEMAS', 136, ICONS.layers, 'default');
+makeCta('cta-linkedin.svg', 'LINKEDIN', 136, ICONS.linkedin, 'default');
+makeCta('cta-whatsapp.svg', 'WHATSAPP', 142, ICONS.whatsapp, 'whatsapp');
+makeCta('cta-email.svg', 'EMAIL', 112, ICONS.mail, 'default');
+makeCta('cta-contacto.svg', 'CONTACTO', 138, ICONS.terminal, 'default');
 
 // ============================================================================
 // 3. PILLARS.SVG — Connected Architecture Pipeline Cards (Animated Signal Flow)
@@ -659,20 +691,26 @@ for (const s of profile.systems) {
 }
 
 // ============================================================================
-// 7. FOOTER.SVG
+// 7. FOOTER.SVG (Matching Deep Space Cyan → Blue → Violet Horizon Wave)
 // ============================================================================
-writeSvg('footer.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 62" width="1200" height="62" role="img" aria-label="${esc(profile.fullName)} — edisonkz.netlify.app">
-  <rect width="1200" height="62" rx="16" fill="${C.bgDeep}" stroke="${C.primary}" stroke-opacity="0.26"/>
-  <text x="28" y="36" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="12" fill="${C.textMuted}">
-    ${esc(profile.fullName)} · <tspan fill="${C.primaryBright}" font-weight="700">Software &amp; Solutions Architect E2E</tspan> · ${esc(profile.location)}
+writeSvg('footer.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="${esc(profile.fullName)} — edisonkz.netlify.app">
+  <defs>
+    <linearGradient id="ftWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="${C.aqua}"/><stop offset="52%" stop-color="${C.primary}"/><stop offset="100%" stop-color="${C.violet}"/>
+    </linearGradient>
+  </defs>
+  <rect y="8" width="1200" height="64" rx="16" fill="${C.bgDeep}" stroke="${C.primary}" stroke-opacity="0.26"/>
+  <path d="M16 10 Q320 2 600 9 T1184 8" fill="none" stroke="url(#ftWave)" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="28" y="45" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="12" fill="${C.textMuted}">
+    ${esc(profile.fullName)} · <tspan fill="${C.aqua}" font-weight="700">Software &amp; Solutions Architect</tspan> · ${esc(profile.location)} · <tspan fill="${C.emerald}">${esc(profile.phone)}</tspan>
   </text>
-  <text x="1172" y="36" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="${C.aqua}">edisonkz.netlify.app ↗</text>
+  <text x="1172" y="45" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="${C.aqua}">edisonkz.netlify.app ↗</text>
 </svg>`);
 
 // ============================================================================
 // 8. AUTO-GENERATE README.md (Zero stray blue underscores, balanced 1 + 2×3)
 // ============================================================================
-const V = '4';
+const V = '5';
 const sysRows = [];
 for (let i = 0; i < profile.systems.length; i += 2) {
   const a = profile.systems[i];
@@ -689,7 +727,7 @@ const readme = `<div align="center">
 
 <br />
 
-<a href="${profile.portfolioUrl}/"><img src="assets/svg/cta-portafolio.svg?v=${V}" height="44" alt="Ver Portafolio" /></a>&nbsp;<a href="${profile.portfolioUrl}/proyectos"><img src="assets/svg/cta-sistemas.svg?v=${V}" height="44" alt="Sistemas" /></a>&nbsp;<a href="${profile.linkedinUrl}"><img src="assets/svg/cta-linkedin.svg?v=${V}" height="44" alt="LinkedIn" /></a>&nbsp;<a href="mailto:${profile.email}"><img src="assets/svg/cta-email.svg?v=${V}" height="44" alt="Email" /></a>&nbsp;<a href="${profile.portfolioUrl}/contacto"><img src="assets/svg/cta-contacto.svg?v=${V}" height="44" alt="Contacto" /></a>
+<a href="${profile.portfolioUrl}/"><img src="assets/svg/cta-portafolio.svg?v=${V}" height="44" alt="Ver Portafolio" /></a>&nbsp;<a href="${profile.portfolioUrl}/proyectos"><img src="assets/svg/cta-sistemas.svg?v=${V}" height="44" alt="Sistemas" /></a>&nbsp;<a href="${profile.linkedinUrl}"><img src="assets/svg/cta-linkedin.svg?v=${V}" height="44" alt="LinkedIn" /></a>&nbsp;<a href="${profile.whatsappUrl}"><img src="assets/svg/cta-whatsapp.svg?v=${V}" height="44" alt="WhatsApp" /></a>&nbsp;<a href="mailto:${profile.email}"><img src="assets/svg/cta-email.svg?v=${V}" height="44" alt="Email" /></a>&nbsp;<a href="${profile.portfolioUrl}/contacto"><img src="assets/svg/cta-contacto.svg?v=${V}" height="44" alt="Contacto" /></a>
 
 <br /><br />
 
