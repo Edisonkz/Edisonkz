@@ -14,6 +14,7 @@ fs.mkdirSync(OUT, { recursive: true });
 
 const theme = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'theme.json'), 'utf8'));
 const profile = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'profile.json'), 'utf8'));
+const portfolioHost = new URL(profile.portfolioUrl).host;
 const C = theme.palette;
 
 // Optional simple-icons loader (falls back gracefully to built-in crisp geometric glyphs)
@@ -120,7 +121,7 @@ function writeSvg(name, content) {
   const trackW = Math.ceil(mx);
 
   writeSvg('hero.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 594" width="1200" height="594" role="img" aria-labelledby="t d">
-  <title id="t">${esc(profile.fullName)} — Software &amp; Solutions Architect E2E</title>
+  <title id="t">${esc(profile.fullName)} — Backend &amp; AI Software Engineer</title>
   <desc id="d">${esc(h.subtitle1)} ${esc(h.subtitle2)}</desc>
   <defs>
     <clipPath id="card"><rect width="1200" height="594" rx="20"/></clipPath>
@@ -693,7 +694,7 @@ for (const s of profile.systems) {
 // ============================================================================
 // 7. FOOTER.SVG (Matching Deep Space Cyan → Blue → Violet Horizon Wave)
 // ============================================================================
-writeSvg('footer.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="${esc(profile.fullName)} — edisonkz.netlify.app">
+writeSvg('footer.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="${esc(profile.fullName)} — ${esc(portfolioHost)}">
   <defs>
     <linearGradient id="ftWave" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="${C.aqua}"/><stop offset="52%" stop-color="${C.primary}"/><stop offset="100%" stop-color="${C.violet}"/>
@@ -702,15 +703,15 @@ writeSvg('footer.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120
   <rect y="8" width="1200" height="64" rx="16" fill="${C.bgDeep}" stroke="${C.primary}" stroke-opacity="0.26"/>
   <path d="M16 10 Q320 2 600 9 T1184 8" fill="none" stroke="url(#ftWave)" stroke-width="2.4" stroke-linecap="round"/>
   <text x="28" y="45" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="12" fill="${C.textMuted}">
-    ${esc(profile.fullName)} · <tspan fill="${C.aqua}" font-weight="700">Software &amp; Solutions Architect</tspan> · ${esc(profile.location)} · <tspan fill="${C.emerald}">${esc(profile.phone)}</tspan>
+    ${esc(profile.fullName)} · <tspan fill="${C.aqua}" font-weight="700">Backend &amp; AI Software Engineer</tspan> · ${esc(profile.location)} · <tspan fill="${C.emerald}">${esc(profile.phone)}</tspan>
   </text>
-  <text x="1172" y="45" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="${C.aqua}">edisonkz.netlify.app ↗</text>
+  <text x="1172" y="45" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="${C.aqua}">${esc(portfolioHost)} ↗</text>
 </svg>`);
 
 // ============================================================================
 // 8. AUTO-GENERATE README.md (Zero stray blue underscores, balanced 1 + 2×3)
 // ============================================================================
-const V = '5';
+const V = '6';
 const sysRows = [];
 for (let i = 0; i < profile.systems.length; i += 2) {
   const a = profile.systems[i];
@@ -723,7 +724,7 @@ for (let i = 0; i < profile.systems.length; i += 2) {
 
 const readme = `<div align="center">
 
-<a href="${profile.portfolioUrl}/"><img src="assets/svg/hero.svg?v=${V}" width="100%" alt="${esc(profile.fullName)} — Software &amp; Solutions Architect E2E" /></a>
+<a href="${profile.portfolioUrl}/"><img src="assets/svg/hero.svg?v=${V}" width="100%" alt="${esc(profile.fullName)} — Backend &amp; AI Software Engineer" /></a>
 
 <br />
 
@@ -753,7 +754,7 @@ ${sysRows.join('\n\n')}
 
 <br /><br />
 
-<a href="${profile.portfolioUrl}/"><img src="assets/svg/footer.svg?v=${V}" width="100%" alt="${esc(profile.fullName)} — edisonkz.netlify.app" /></a>
+<a href="${profile.portfolioUrl}/"><img src="assets/svg/footer.svg?v=${V}" width="100%" alt="${esc(profile.fullName)} — ${esc(portfolioHost)}" /></a>
 
 </div>
 `;
