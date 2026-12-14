@@ -34,6 +34,14 @@
 
 <br /><br />
 
+<sub>
+  🏆 <a href="https://edisonsivipaucar.netlify.app/noticias/samsung-innovation-campus-2026/"><strong>Reconocimiento al desempeño académico — Samsung Innovation Campus Perú 2026 (Top 4)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://edisonsivipaucar.netlify.app/noticias/">Archivo de Noticias y Prensa (5 medios)</a>
+</sub>
+
+<br /><br />
+
 <a href="https://edisonsivipaucar.netlify.app/"><img src="assets/svg/footer.svg?v=6" width="100%" alt="Edison Edgar Sivipaucar Quispe — edisonsivipaucar.netlify.app" /></a>
 
 </div>
